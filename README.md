@@ -22,6 +22,19 @@ src/main/java/com/example/taskmanager/
 
 See [Notes.md](Notes.md) for a walkthrough of how the Entity → Repository → Service → Controller chain fits together.
 
+## Project Origin
+
+This project was scaffolded from [Spring Initializr](https://start.spring.io) via its CLI endpoint:
+
+```bash
+curl -G https://start.spring.io/starter.zip \
+  -d type=gradle-project-kotlin -d language=java -d javaVersion=21 \
+  -d groupId=com.example -d artifactId=taskmanager -d name=taskmanager \
+  -d packageName=com.example.taskmanager \
+  -d dependencies=web,data-jpa,h2 \
+  -o starter.zip
+```
+
 ## Getting Started
 
 Run the app with the Gradle wrapper:
